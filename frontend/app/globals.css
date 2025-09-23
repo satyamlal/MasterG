@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 24 10% 10%;
+
+    /* Saffron themed primary */
+    --primary: 42 96% 50%; /* saffron */
+    --primary-foreground: 24 100% 6%;
+
+    --secondary: 24 28% 96%;
+    --secondary-foreground: 24 10% 20%;
+
+    --muted: 24 28% 96%;
+    --muted-foreground: 24 5% 45%;
+
+    --accent: 24 96% 90%;
+    --accent-foreground: 24 40% 20%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 24 20% 88%;
+    --input: 24 20% 88%;
+    --ring: 42 96% 50%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 24 10% 10%;
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 24 10% 6%;
+    --foreground: 24 10% 98%;
+    --primary: 42 96% 60%;
+    --primary-foreground: 24 100% 6%;
+    --secondary: 24 10% 12%;
+    --secondary-foreground: 24 10% 96%;
+    --muted: 24 10% 12%;
+    --muted-foreground: 24 5% 65%;
+    --accent: 24 96% 20%;
+    --accent-foreground: 24 96% 90%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 24 10% 18%;
+    --input: 24 10% 18%;
+    --ring: 42 96% 60%;
+    --card: 24 10% 8%;
+    --card-foreground: 24 10% 96%;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply px-4 py-2 rounded-lg font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2;
+  }
+
+  .btn-primary {
+    @apply bg-saffron-600 text-white hover:bg-saffron-700 focus:ring-saffron-500;
+  }
+
+  .btn-secondary {
+    @apply bg-gray-100 text-gray-900 hover:bg-gray-200 focus:ring-gray-500;
+  }
+
+  .btn-outline {
+    @apply border-2 border-saffron-600 text-saffron-700 hover:bg-saffron-600 hover:text-white focus:ring-saffron-500;
+  }
+
+  .input {
+    @apply w-full px-3 py-2 border border-input bg-background text-foreground rounded-lg focus:outline-none focus:ring-2 focus:ring-saffron-500 focus:border-saffron-500;
+  }
+
+  .card {
+    @apply bg-card text-card-foreground rounded-xl shadow-sm border border-border p-6;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
