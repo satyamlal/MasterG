@@ -1,0 +1,25 @@
+{
+  "watch": [
+    "src/**/*",
+    ".env"
+  ],
+  "ext": "ts,js,json",
+  "ignore": [
+    "src/**/*.test.ts",
+    "src/**/*.spec.ts",
+    "dist/**/*",
+    "node_modules/**/*"
+  ],
+  "exec": "ts-node -r tsconfig-paths/register src/server.ts",
+  "env": {
+    "NODE_ENV": "development"
+  },
+  "delay": "2000",
+  "colours": true,
+  "legacyWatch": false,
+  "verbose": true,
+  "signal": "SIGTERM",
+  "events": {
+    "restart": "echo 'MasterG Backend restarted due to file changes...'"
+  }
+}
