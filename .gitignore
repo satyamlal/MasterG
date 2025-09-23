@@ -24,13 +24,14 @@ tmp/
 
 # .env files (NEVER commit secrets)
 .env
-.env.*
 **/.env
+.env.*
 **/.env.*
-backend/.env
-backend/.env.*
-frontend/.env
-frontend/.env.*
+
+# Allow example env files (safe to commit)
+!.env.example
+!**/.env.example
+!**/.env.local.example
 
 # direnv / shell envs
 .envrc
